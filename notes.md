@@ -151,6 +151,8 @@ Avec blabla du développement a l'intégration continue, le reporting de bug aut
 
 - différence entre intégration continue et tests unitaire (image du lavabo + séchoir à mains côte à côte). Les test unitaires vont tester la cohérence d'une partie du système tandis que l'intégration va tester la cohérence de l'échange entre divers systèmes / fonctions.
 
+- historique (déploiement manuel, script expect, outil de déploiement, ...)
+
 ### Sécurité
 
 - Gestion des tokens, gestion des comptes.
